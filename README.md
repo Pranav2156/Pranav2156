@@ -35,16 +35,7 @@
 
 ---
 
-## 🚀 My Projects
-
-| Project | Description | Language |
-|:---|:---|:---|
-| [Kitchen Rush Game](https://github.com/Pranav2156/Kitchen-Rush-Game) | Game development project | C# |
-| [Kitchen Rush WebBuild](https://github.com/Pranav2156/Kitchen-Rush-WebBuild) | Web version of Kitchen Rush | HTML |
-| [Media Player Clone](https://github.com/Pranav2156/Media_Player_Clone) | Spotify-inspired clone for learning | HTML |
-| [TodoApp](https://github.com/Pranav2156/TodoApp) | Task management application | JavaScript |
-| [2048](https://github.com/Pranav2156/2048) | 2048 puzzle game | TypeScript |
-| [Cpp-DSA-Codes](https://github.com/Pranav2156/Cpp-DSA-Codes) | DSA and programming practice | C++ |
+![Uploading image.png…]()
 
 ---
 
