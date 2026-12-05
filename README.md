@@ -52,13 +52,17 @@
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pranav2156&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://ghstats.dev/api/card?username=Pranav2156&theme=tokyonight" width="90%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav2156&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://ghstats.dev/api/langs?username=Pranav2156&theme=tokyonight&layout=compact" width="90%" />
 
 </div>
+
 
 ---
 
