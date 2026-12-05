@@ -5,9 +5,7 @@
 
 ### BE Information Technology Student | Developer
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Pranav2156&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
-</p>
+
 
 </div>
 
@@ -55,13 +53,17 @@
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=Pranav2156&theme=tokyonight" width="90%" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pranav2156&show_icons=true&theme=github_dark&hide_border=true)
 
-<img src="https://ghstats.dev/api/langs?username=Pranav2156&theme=tokyonight&layout=compact" width="90%" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav2156&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
+
 
 
 ---
