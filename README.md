@@ -25,7 +25,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,cs,js,ts,html" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,cs,js,ts,html" />
 
 ### Tools & Environment
 
