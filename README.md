@@ -50,17 +50,11 @@
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pranav2156&show_icons=true&theme=github_dark&hide_border=true)
+<img src="https://github-stats-extended.vercel.app/api?username=Pranav2156&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav2156&layout=compact&theme=github_dark&hide_border=true)
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pranav2156&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 
 </div>
 
