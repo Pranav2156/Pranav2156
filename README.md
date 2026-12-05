@@ -29,7 +29,7 @@
 
 ### Tools & Environment
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,mysql" />
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,mysql,mongodb" />
 
 </div>
 
