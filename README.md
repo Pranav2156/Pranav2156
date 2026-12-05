@@ -69,15 +69,16 @@
 </td>
 </tr>
 
-<tr>
+
 <td width="33%" align="center">
-<h3>📝 TodoApp</h3>
-<a href="https://github.com/Pranav2156/TodoApp">
+<h3>🤖 ML-Projects</h3>
+<a href="https://github.com/Pranav2156/ML-Projects">
 <img src="https://img.shields.io/badge/VIEW_REPO-181717?style=for-the-badge&logo=github"/>
 </a>
-<p>Task management application</p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+<p>Machine learning projects and experiments</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 </td>
+
 
 <td width="33%" align="center">
 <h3>🎮 2048</h3>
