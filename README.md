@@ -55,8 +55,3 @@
 
 ---
 
-<div align="center">
-
-### Thanks for visiting! ⭐
-
-</div>
