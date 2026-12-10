@@ -39,19 +39,6 @@
 
 
 
-## 📊 GitHub Statistics
-
-
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Pranav2156&show_icons=true&theme=gruvbox&hide_border=true" width="49%" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pranav2156&layout=compact&theme=gruvbox&hide_border=true" width="49%" />
-
-<img src="https://streak-stats.demolab.com/?user=Pranav2156&theme=gruvbox&hide_border=true" width="70%" />
-
-</div>
 
 
 
